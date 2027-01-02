@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ketch</title>
+<meta name="description" content="Ketch : verbes irréguliers, règle SoFTKeTCHuP et prépositions fixes du néerlandais.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2447c5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ketch-192.png">
+<link rel="apple-touch-icon" href="ketch-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+<main>
+<header id="head"></header>
+<div id="view"></div>
+<footer id="foot"></footer>
+</main>
+<p id="live" class="sr" role="status"></p>
+<script src="themes/irreguliers.js?v=6"></script>
+<script src="themes/reguliers.js?v=6"></script>
+<script src="themes/prepositions.js?v=6"></script>
+<script src="app.js?v=6"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body>
+</html>
